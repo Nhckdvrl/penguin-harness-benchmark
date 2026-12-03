@@ -49,4 +49,4 @@ uvx --from harbor==0.23.0 harbor run -p tasks -i autoresearch-infra-fixed-steps 
 - **Reading the result**: Harbor writes `<jobs dir>/<job name>/<task>__<id>/result.json`. The score is `verifier_result.rewards.reward` × 100; cost is `agent_result.cost_usd`;
   duration is `agent_execution.finished_at` − `agent_execution.started_at`; Session id is `harbor:<trial directory name>`. The checks, the speed-ups, the steady-state step time,
   the end-to-end elapsed time and `val_bpb` are in `verifier/autoresearch_metrics.json`.
-- **Status**: draft. Calibrated end to end on an A100 80 GB with the data repository's setup without Docker (its README has the numbers); a Harbor trial on a GPU has not been run yet.
+- **Status**: draft. Calibrated end to end on an A100 80 GB with the data repository's setup without Docker (its README has the numbers). The two images build, and a Harbor trial with the `nop` agent runs the verifier and records its reward on a host without a GPU; a Harbor trial on a GPU has not been run yet.
