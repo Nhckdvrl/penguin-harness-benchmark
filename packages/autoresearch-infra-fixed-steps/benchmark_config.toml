@@ -7,11 +7,7 @@ version = "0.1.0"
 last_update = "2026-12-03T06:21:00Z"
 status = "draft"
 data_url = "https://github.com/Nhckdvrl/autoresearch-infra"
-references = [
-  "https://github.com/karpathy/autoresearch/tree/228791fb499afffb54b46200aca536f79142f117",
-  "https://github.com/Prism-Shadow/penguin-harness/pull/1551#issuecomment-6997394473",
-  "https://gist.github.com/Nhckdvrl/18b16626da74de0a8acc01fa753dc3b1"
-]
+references = ["https://github.com/karpathy/autoresearch"]
 
 [author]
 name = "Nhckdvrl"
