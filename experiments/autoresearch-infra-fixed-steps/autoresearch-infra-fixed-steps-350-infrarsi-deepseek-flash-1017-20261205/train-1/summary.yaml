@@ -1,0 +1,11 @@
+time: '2026-12-05T21:43:29Z'
+summary: 'One B-Comp search (16 full runs) promoted c5, torch.compile with mode max-autotune-no-cudagraphs: x1.015 per update in the engine''s fresh re-run. Score: the reward of that speed-up.'
+summary_zh: 一次 B-Comp 搜索（16 次完整运行），晋升 c5（torch.compile 改用 max-autotune-no-cudagraphs）：引擎复测每步 x1.015。分数：该加速比对应的奖励。
+score_mean: 51.89
+score_std: null
+n_attempt: 1
+cost: 0.505
+duration_ms: 11929319
+n_input_tokens: 49024507
+n_cache_tokens: 48132992
+n_output_tokens: 378040
