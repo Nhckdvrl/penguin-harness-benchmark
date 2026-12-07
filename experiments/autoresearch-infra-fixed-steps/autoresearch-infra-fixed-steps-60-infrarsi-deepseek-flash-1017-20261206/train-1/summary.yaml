@@ -1,6 +1,6 @@
 time: '2026-12-06T11:35:29Z'
-summary: 'One B-Comp search (16 full runs) promoted c14, three train.py patches: torch.compile with mode max-autotune-no-cudagraphs, the rotary embedding written into one buffer instead of torch.cat, and one fused QKV GEMM per layer. x1.038 per update in the engine''s fresh re-run. Score: the reward of that speed-up.'
-summary_zh: 一次 B-Comp 搜索（16 次完整运行），晋升 c14，对 train.py 的三处修改：torch.compile 改用 max-autotune-no-cudagraphs，旋转位置编码写入同一缓冲区而不用 torch.cat，每层 Q/K/V 合并为一次 GEMM。引擎复测每步 x1.038。分数：该加速比对应的奖励。
+summary: 'One B-Comp search (16 full runs) promoted c14, three train.py patches: torch.compile with mode max-autotune-no-cudagraphs, the rotary embedding written into one buffer instead of torch.cat, and one fused QKV GEMM per layer. Search metric and score, both on this Case''s steady-state time: x1.038 per update in the engine''s back-to-back re-run.'
+summary_zh: 一次 B-Comp 搜索（16 次完整运行），晋升 c14，对 train.py 的三处修改：torch.compile 改用 max-autotune-no-cudagraphs，旋转位置编码写入同一缓冲区而不用 torch.cat，每层 Q/K/V 合并为一次 GEMM。搜索指标和分数都按本 Case 的稳态每步时间计：引擎背靠背复测 x1.038。
 score_mean: 54.59
 score_std: null
 n_attempt: 1
