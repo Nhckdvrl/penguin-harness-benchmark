@@ -5,7 +5,7 @@ description = "Make a fixed AutoResearch pretraining workload (a 50M-parameter G
 description_zh = "在不改变计算内容的前提下，让固定的 AutoResearch 预训练负载（50M 参数 GPT，代码、数据与 tokenizer 均已锁定）在单卡上跑得更快，共两个 Case：60 次优化器更新，按稳态步耗时评分，计时窗口以外的耗时不得比基线多出 10% 以上；350 次更新（约为上游 5 分钟的训练预算），按含启动与编译的端到端耗时评分。评测脚本用自己的测量手段检查训练约定（模型、优化器与调度、全局 batch、更新次数、数据、loss 与 val_bpb）。"
 version = "0.2.0"
 last_update = "2026-12-08T08:00:00Z"
-status = "draft"
+status = "published"
 data_url = "https://github.com/Nhckdvrl/autoresearch-infra"
 references = ["https://github.com/karpathy/autoresearch"]
 
