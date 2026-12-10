@@ -1,7 +1,7 @@
 # WebArena Shopping task 270: `shopping-270`
 
 - Benchmark: WebArena Shopping (test split), self-hosted `shopping_final_0712` store, a Harbor task
-- Task: `shopping-270` in https://github.com/Nhckdvrl/webarena-shopping/tree/9b95f62c93bb8cbefec2a7534fe52b82adf16659/tasks/shopping-270
+- Task: `shopping-270` in https://github.com/Nhckdvrl/webarena-shopping/tree/77d4ed251cad0b3f572edb5fba36fa3b0db9acf7/tasks/shopping-270
 - Upstream: [web-arena-x/webarena@dce04686](https://github.com/web-arena-x/webarena/tree/dce04686a56253aefba7b18a4fa0937cf1dc987b) task 270 (template 139), scored by `url_match`
 - Environment: a fresh store container per trial (reset by construction), the customer already signed in; the Agent drives headless Chromium through `penguin browser` · Agent network: the store and the model API only · Verifier: same container, after the Agent
 
@@ -11,7 +11,7 @@ Show me products under $30 in "men shoes" category
 
 Set `ADAPTER_DIR` to the absolute path of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) used for this evaluation.
 
-This case does not run in a Workspace. It is a Harbor task with two containers: the store, from the `shopping_final_0712` image, and the Agent's container with the browser. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and the [setup in the data repository's README](https://github.com/Nhckdvrl/webarena-shopping/blob/9b95f62c93bb8cbefec2a7534fe52b82adf16659/README.md) (load the store image, build the browser image and the install bundle), then from the data repository's root at `9b95f62c93bb8cbefec2a7534fe52b82adf16659`:
+This case does not run in a Workspace. It is a Harbor task with two containers: the store, from the `shopping_final_0712` image, and the Agent's container with the browser. Follow the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents) and the [setup in the data repository's README](https://github.com/Nhckdvrl/webarena-shopping/blob/77d4ed251cad0b3f572edb5fba36fa3b0db9acf7/README.md) (load the store image, build the browser image and the install bundle), then from the data repository's root at `77d4ed251cad0b3f572edb5fba36fa3b0db9acf7`:
 
 ```bash
 export PYTHONPATH="$ADAPTER_DIR"
