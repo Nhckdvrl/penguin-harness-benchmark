@@ -1,5 +1,5 @@
 experiment_id: autoresearch-infra-fixed-steps-baseline-deepseek-flash-1017-20261213
-status: draft
+status: published
 submit_time: '2026-12-12T18:16:22Z'
 harness_name: PenguinHarness
 harness_version: 0.2.20
