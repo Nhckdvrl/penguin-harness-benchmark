@@ -5,7 +5,7 @@ description = "10 WebArena Shopping tasks on a self-hosted store, scored determi
 description_zh = "自托管商店上的 10 道 WebArena Shopping 题，按最终答案（exact_match / must_include）或浏览器最终页面（url_match）确定性评分；按模板划分的 30/10 两份中的训练集。"
 version = "0.1.0"
 last_update = "2026-12-15T08:57:24Z"
-status = "draft"
+status = "published"
 data_url = "https://github.com/Nhckdvrl/webarena-shopping"
 references = ["https://arxiv.org/abs/2307.13854", "https://github.com/web-arena-x/webarena/tree/dce04686a56253aefba7b18a4fa0937cf1dc987b", "https://github.com/Prism-Shadow/penguin-harness/pull/1690"]
 
