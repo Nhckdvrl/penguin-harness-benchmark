@@ -1,5 +1,5 @@
 experiment_id: "webarena-shopping-h1-empty-library-deepseek-flash-1017-20261210"
-status: "draft"
+status: "published"
 submit_time: "2026-12-11T02:32:03Z"
 harness_name: "PenguinHarness"
 harness_version: "0.2.21"
