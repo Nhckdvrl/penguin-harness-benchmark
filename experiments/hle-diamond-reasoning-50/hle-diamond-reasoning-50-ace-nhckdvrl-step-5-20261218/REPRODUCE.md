@@ -84,6 +84,8 @@ penguin config model add --root <data root> --provider stepfun --model-id step-5
   --price-cache-write 1.0 --price-cache-read 0.1 --price-output 2.7 --set-default
 ```
 
+思考强度：请在同一个条目里加上 `thinking_levels = ["low", "medium", "high", "xhigh", "max"]`，并在 `job-step.yaml` 里保留 `thinking: max`。PenguinHarness 0.2.23 对没有 `thinking_levels` 的自定义 openai-chat 条目会扣下 `--thinking`；我们原来的运行就是这样，请求里没有 `reasoning_effort`，Step-5 按服务端默认强度运行。实测这个默认强度和 `max` 一致，见记录仓库的 `thinking-level-probe/`。所以按本文复跑时，参数会真的以 `max` 发出，这是和原运行唯一的差别。
+
 key 不要写在命令行里：可以写进 `<data root>/projects/default_project/.project_config.toml` 对应条目的 `api_key`（权限 600），参考 `<records>/tools/inject_key.py`。
 
 ### 3.4 运行
