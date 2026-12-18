@@ -4,7 +4,7 @@
   time: "2026-12-17T23:01:46Z"
   score: 100.0
   cost: 0.266723
-  duration_ms: 220001
+  duration_ms: 279499
   n_input_tokens: 1399601
   n_cache_tokens: 1319680
   n_output_tokens: 20309
@@ -15,7 +15,7 @@
   time: "2026-12-17T23:19:12Z"
   score: 0.0
   cost: 0.096539
-  duration_ms: 94641
+  duration_ms: 149238
   n_input_tokens: 364462
   n_cache_tokens: 326912
   n_output_tokens: 9740
@@ -26,7 +26,7 @@
   time: "2026-12-18T00:24:27Z"
   score: 100.0
   cost: 0.023215
-  duration_ms: 18603
+  duration_ms: 92740
   n_input_tokens: 74509
   n_cache_tokens: 60416
   n_output_tokens: 1141
@@ -37,7 +37,7 @@
   time: "2026-12-18T00:41:45Z"
   score: 0.0
   cost: 0.026337
-  duration_ms: 24494
+  duration_ms: 72066
   n_input_tokens: 50958
   n_cache_tokens: 33024
   n_output_tokens: 1889
@@ -48,7 +48,7 @@
   time: "2026-12-17T23:44:44Z"
   score: 100.0
   cost: 0.236585
-  duration_ms: 248808
+  duration_ms: 301146
   n_input_tokens: 1274683
   n_cache_tokens: 1199360
   n_output_tokens: 15306
@@ -59,7 +59,7 @@
   time: "2026-12-18T00:11:02Z"
   score: 100.0
   cost: 0.107139
-  duration_ms: 273804
+  duration_ms: 333040
   n_input_tokens: 403685
   n_cache_tokens: 371712
   n_output_tokens: 14072
@@ -70,7 +70,7 @@
   time: "2026-12-18T00:09:35Z"
   score: 0.0
   cost: 1.090515
-  duration_ms: 771012
+  duration_ms: 850088
   n_input_tokens: 8404809
   n_cache_tokens: 8225024
   n_output_tokens: 32677
@@ -81,7 +81,7 @@
   time: "2026-12-17T23:54:19Z"
   score: 100.0
   cost: 0.339215
-  duration_ms: 280171
+  duration_ms: 330911
   n_input_tokens: 1810613
   n_cache_tokens: 1673728
   n_output_tokens: 12947
@@ -92,7 +92,7 @@
   time: "2026-12-17T23:52:19Z"
   score: 100.0
   cost: 0.049272
-  duration_ms: 38686
+  duration_ms: 97978
   n_input_tokens: 79210
   n_cache_tokens: 45312
   n_output_tokens: 4016
@@ -103,7 +103,7 @@
   time: "2026-12-17T23:59:45Z"
   score: 100.0
   cost: 0.063438
-  duration_ms: 100760
+  duration_ms: 147108
   n_input_tokens: 135113
   n_cache_tokens: 110848
   n_output_tokens: 10403
@@ -114,7 +114,7 @@
   time: "2026-12-17T23:08:09Z"
   score: 100.0
   cost: 0.119599
-  duration_ms: 108792
+  duration_ms: 153363
   n_input_tokens: 423734
   n_cache_tokens: 366848
   n_output_tokens: 9640
@@ -125,7 +125,7 @@
   time: "2026-12-17T23:46:26Z"
   score: 0.0
   cost: 0.080129
-  duration_ms: 105598
+  duration_ms: 148957
   n_input_tokens: 266874
   n_cache_tokens: 236288
   n_output_tokens: 9598
@@ -136,7 +136,7 @@
   time: "2026-12-17T23:13:13Z"
   score: 0.0
   cost: 0.360038
-  duration_ms: 904484
+  duration_ms: 969414
   n_input_tokens: 2120433
   n_cache_tokens: 2022400
   n_output_tokens: 22135
@@ -148,7 +148,7 @@
   time: "2026-12-17T23:18:40Z"
   score: 100.0
   cost: 0.062712
-  duration_ms: 71107
+  duration_ms: 116327
   n_input_tokens: 137434
   n_cache_tokens: 101888
   n_output_tokens: 6288
@@ -159,7 +159,7 @@
   time: "2026-12-18T00:17:01Z"
   score: 0.0
   cost: 0.054991
-  duration_ms: 61218
+  duration_ms: 156770
   n_input_tokens: 191464
   n_cache_tokens: 158720
   n_output_tokens: 2361
@@ -170,7 +170,7 @@
   time: "2026-12-17T23:27:33Z"
   score: 100.0
   cost: 0.307743
-  duration_ms: 322814
+  duration_ms: 376120
   n_input_tokens: 1378230
   n_cache_tokens: 1278464
   n_output_tokens: 29678
@@ -181,7 +181,7 @@
   time: "2026-12-17T23:36:59Z"
   score: 100.0
   cost: 0.06697
-  duration_ms: 132223
+  duration_ms: 189997
   n_input_tokens: 240275
   n_cache_tokens: 205056
   n_output_tokens: 4165
@@ -192,7 +192,7 @@
   time: "2026-12-18T00:39:16Z"
   score: 0.0
   cost: 0.266869
-  duration_ms: 908562
+  duration_ms: 1026331
   n_input_tokens: 1390369
   n_cache_tokens: 1331712
   n_output_tokens: 27793
@@ -204,7 +204,7 @@
   time: "2026-12-18T00:42:30Z"
   score: 100.0
   cost: 0.139345
-  duration_ms: 230922
+  duration_ms: 346809
   n_input_tokens: 242933
   n_cache_tokens: 162816
   n_output_tokens: 15906
@@ -215,7 +215,7 @@
   time: "2026-12-17T23:22:47Z"
   score: 100.0
   cost: 0.030813
-  duration_ms: 36656
+  duration_ms: 91829
   n_input_tokens: 56625
   n_cache_tokens: 39936
   n_output_tokens: 3752
@@ -226,7 +226,7 @@
   time: "2026-12-17T23:35:50Z"
   score: 100.0
   cost: 0.030965
-  duration_ms: 37169
+  duration_ms: 100127
   n_input_tokens: 79007
   n_cache_tokens: 63232
   n_output_tokens: 3284
@@ -237,7 +237,7 @@
   time: "2026-12-17T23:14:47Z"
   score: 100.0
   cost: 0.05354
-  duration_ms: 66221
+  duration_ms: 125557
   n_input_tokens: 191698
   n_cache_tokens: 172544
   n_output_tokens: 6345
@@ -248,7 +248,7 @@
   time: "2026-12-18T00:33:37Z"
   score: 100.0
   cost: 0.030052
-  duration_ms: 31973
+  duration_ms: 130159
   n_input_tokens: 82368
   n_cache_tokens: 65536
   n_output_tokens: 2469
@@ -259,7 +259,7 @@
   time: "2026-12-17T23:30:25Z"
   score: 100.0
   cost: 0.040748
-  duration_ms: 46775
+  duration_ms: 100078
   n_input_tokens: 105027
   n_cache_tokens: 86016
   n_output_tokens: 4865
@@ -270,7 +270,7 @@
   time: "2026-12-18T00:18:00Z"
   score: 100.0
   cost: 0.052165
-  duration_ms: 107221
+  duration_ms: 181655
   n_input_tokens: 115971
   n_cache_tokens: 82176
   n_output_tokens: 3760

@@ -18,6 +18,14 @@ python3 records/tools/recompute_scores.py records \
   - 联网审计（`network_audit`）。
 - 脚本按 RFC 文件的口径重算：每题 reward × 100；执行失败和未解决的判分失败记 0 分，留在 25 题的分母里。
 - 加 `--check` 时，脚本会和本目录下各阶段的 `summary.yaml` 逐项比对，有不一致就以状态码 1 退出。
+- 耗时按仓库 README 的定义：每个 trial 的 `agent_execution.finished_at` − `agent_execution.started_at`，换算成毫秒（即 `trials/*.jsonl` 里的 `agent_finished` − `agent_started`）。核对逐题记录和 `summary.yaml` 的 `duration_ms`：
+
+  ```bash
+  git -C records checkout --detach da546a4c1a2d8093c5045570bdf75136531cb305
+  python3 records/tools/recompute_duration.py records experiments/hle-diamond-reasoning-50 --check
+  ```
+
+  这个脚本是后加的，所以要切到上面这个提交；`trials/` 的内容和 `c830b1a` 相同。
 
 ## 2. 状态包
 
