@@ -6,7 +6,7 @@
 
 ```bash
 git clone https://github.com/Nhckdvrl/hle-diamond-step-ace-records records
-git -C records checkout --detach 8f586ef97c0862a20a99c8c40afaf50cd31c7235
+git -C records checkout --detach 8016f40d1f3450d1a8c1674597f1fd0febc1b9be
 python3 records/tools/recompute_scores.py records \
   --check experiments/hle-diamond-reasoning-50
 ```
@@ -64,11 +64,15 @@ git -C penguin-benchmark-adapter checkout dff66d9c5f0eb0db6ad3952f31ce232d1175c3
 git -C penguin-benchmark-adapter sparse-checkout set agents
 git -C penguin-benchmark-adapter apply <records>/tools/run-sh-wait-120s.diff
 export ADAPTER_DIR=$PWD/penguin-benchmark-adapter/agents
-sh <records>/tools/make_install_bundle_pinned.sh "$ADAPTER_DIR" bundles/penguin-cli-0.2.23-node-24.18.0-linux-x86_64.tar.gz
+sh <records>/tools/make_install_bundle_pinned.sh "$ADAPTER_DIR" bundles/penguin-cli-0.2.23-node-24.18.0-linux-x86_64.tar.gz \
+  0.2.23 24.18.0 <records>/tools/penguin-bench-0.2.23.package-lock.json
 ```
 
 - 补丁 `run-sh-wait-120s.diff` 只把服务就绪的两个等待从 60 秒和 30 秒延长到 120 秒。原因是服务器负载高时，容器里的服务 30 秒内常常还没写出 API token。
-- 安装包脚本和适配器自带的版本只有一处不同：npm overrides 把 `chevrotain` 固定在 13.3.0。原因是 `chevrotain@13.4.0` 依赖的 `@chevrotain/cst-dts-gen@13.4.0` 不在 npm 上，直接安装 0.2.23 会报 ETARGET。
+- 安装包脚本和适配器自带的版本只有两处不同：
+  - npm overrides 把 `chevrotain` 固定在 13.3.0。原因是 `chevrotain@13.4.0` 依赖的 `@chevrotain/cst-dts-gen@13.4.0` 不在 npm 上，直接安装 0.2.23 会报 ETARGET。
+  - 给了锁文件时用 `npm ci` 安装，所有依赖的版本和我们运行时用的安装包一致（371 个包，已核对）。
+- 安装包的字节哈希每次构建都不同，因为 `bundle.json` 里有构建时间，tar 里也有时间戳。我们运行时用的安装包 SHA-256 是 `0940a13e…1756`。
 
 ### 3.3 模型条目
 在主机的 PenguinHarness 数据根下加 Step-5。Step Plan 的 base URL 是 `https://api.stepfun.com/step_plan/v1`；直接用 `https://api.stepfun.com/v1` 会按量扣费。

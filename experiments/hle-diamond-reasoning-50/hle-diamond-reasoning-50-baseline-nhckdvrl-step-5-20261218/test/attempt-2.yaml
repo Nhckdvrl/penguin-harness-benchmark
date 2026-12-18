@@ -8,7 +8,7 @@
   n_input_tokens: 93575
   n_cache_tokens: 79360
   n_output_tokens: 3291
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66eae4e351a34eec5d943952__ddWiY4T/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66eae4e351a34eec5d943952__ddWiY4T/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66eefc79e487aa1349195d5f"
@@ -19,7 +19,7 @@
   n_input_tokens: 293480
   n_cache_tokens: 267008
   n_output_tokens: 10572
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66eefc79e487aa1349195d5f__w9SNgfa/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66eefc79e487aa1349195d5f__w9SNgfa/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66f19a7b768aced3a5e2ba8a"
@@ -30,7 +30,7 @@
   n_input_tokens: 74682
   n_cache_tokens: 62208
   n_output_tokens: 1803
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66f19a7b768aced3a5e2ba8a__5y9qyXR/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66f19a7b768aced3a5e2ba8a__5y9qyXR/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66f8cff8469c315e2c9ed2f6"
@@ -41,7 +41,7 @@
   n_input_tokens: 1819648
   n_cache_tokens: 1741312
   n_output_tokens: 18039
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2-rerun1/HLE-66f8cff8469c315e2c9ed2f6__HALGc4s/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2-rerun1/HLE-66f8cff8469c315e2c9ed2f6__HALGc4s/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66fb75ded83ed7a299fdd136"
@@ -52,7 +52,7 @@
   n_input_tokens: 20503
   n_cache_tokens: 9472
   n_output_tokens: 862
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66fb75ded83ed7a299fdd136__kfoLvR4/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66fb75ded83ed7a299fdd136__kfoLvR4/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66fb931a089552943999ce86"
@@ -63,7 +63,7 @@
   n_input_tokens: 445127
   n_cache_tokens: 415488
   n_output_tokens: 20091
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66fb931a089552943999ce86__QYt788c/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66fb931a089552943999ce86__QYt788c/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-66fc5b54ffa390c4af01820f"
@@ -74,7 +74,7 @@
   n_input_tokens: 4617457
   n_cache_tokens: 4466432
   n_output_tokens: 29861
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-66fc5b54ffa390c4af01820f__6BHjKMR/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-66fc5b54ffa390c4af01820f__6BHjKMR/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-670db60f6f63b774df6f4daa"
@@ -85,7 +85,7 @@
   n_input_tokens: 717704
   n_cache_tokens: 667648
   n_output_tokens: 7100
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-670db60f6f63b774df6f4daa__rEPzS87/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-670db60f6f63b774df6f4daa__rEPzS87/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-67169906187dc7ac4a7ae1a8"
@@ -96,7 +96,7 @@
   n_input_tokens: 40403
   n_cache_tokens: 24064
   n_output_tokens: 4926
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-67169906187dc7ac4a7ae1a8__UUbLocg/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-67169906187dc7ac4a7ae1a8__UUbLocg/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-6717cfeee8995e9e60504f33"
@@ -107,7 +107,7 @@
   n_input_tokens: 75102
   n_cache_tokens: 56576
   n_output_tokens: 7413
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-6717cfeee8995e9e60504f33__jvffByZ/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-6717cfeee8995e9e60504f33__jvffByZ/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-671ad5ceed3d54e87368bc68"
@@ -118,7 +118,7 @@
   n_input_tokens: 44032
   n_cache_tokens: 31488
   n_output_tokens: 2337
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-671ad5ceed3d54e87368bc68__heoAqS2/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-671ad5ceed3d54e87368bc68__heoAqS2/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-671c967c28f032dc5fafd07f"
@@ -129,7 +129,7 @@
   n_input_tokens: 212686
   n_cache_tokens: 183296
   n_output_tokens: 10128
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-671c967c28f032dc5fafd07f__t8hSpcf/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-671c967c28f032dc5fafd07f__t8hSpcf/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-671f8aa5e8fbfa3cf02ce3b6"
@@ -140,7 +140,7 @@
   n_input_tokens: 206624
   n_cache_tokens: 140544
   n_output_tokens: 55858
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-671f8aa5e8fbfa3cf02ce3b6__zjqBC4A/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-671f8aa5e8fbfa3cf02ce3b6__zjqBC4A/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-6723cdf07a517fb44dd35e47"
@@ -151,7 +151,7 @@
   n_input_tokens: 215586
   n_cache_tokens: 193792
   n_output_tokens: 9088
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-6723cdf07a517fb44dd35e47__z2ujaj9/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-6723cdf07a517fb44dd35e47__z2ujaj9/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-6724a2dd9138921d6f17231a"
@@ -162,7 +162,7 @@
   n_input_tokens: 294163
   n_cache_tokens: 237056
   n_output_tokens: 7751
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-6724a2dd9138921d6f17231a__HpcTwAh/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-6724a2dd9138921d6f17231a__HpcTwAh/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-672bb9be168a1a30f1f92fcc"
@@ -173,7 +173,7 @@
   n_input_tokens: 441909
   n_cache_tokens: 398080
   n_output_tokens: 24893
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-672bb9be168a1a30f1f92fcc__9GLAeio/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-672bb9be168a1a30f1f92fcc__9GLAeio/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-672f7b5d47d2f4c7ca9ff600"
@@ -184,7 +184,7 @@
   n_input_tokens: 136703
   n_cache_tokens: 115712
   n_output_tokens: 7348
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-672f7b5d47d2f4c7ca9ff600__zvmqFdG/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-672f7b5d47d2f4c7ca9ff600__zvmqFdG/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-67378905b73b79a4008926af"
@@ -195,7 +195,7 @@
   n_input_tokens: 251931
   n_cache_tokens: 229632
   n_output_tokens: 7415
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-67378905b73b79a4008926af__Pc2zJ3V/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-67378905b73b79a4008926af__Pc2zJ3V/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-6739374caf97ceab210adc21"
@@ -206,7 +206,7 @@
   n_input_tokens: 359274
   n_cache_tokens: 317952
   n_output_tokens: 13322
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-6739374caf97ceab210adc21__j8H2XvU/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-6739374caf97ceab210adc21__j8H2XvU/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-67393de74954110962f03245"
@@ -217,7 +217,7 @@
   n_input_tokens: 20593
   n_cache_tokens: 9216
   n_output_tokens: 2500
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-67393de74954110962f03245__LGtyY3E/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-67393de74954110962f03245__LGtyY3E/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-673db2b5cafd05346e5ea4b8"
@@ -228,7 +228,7 @@
   n_input_tokens: 21802
   n_cache_tokens: 9216
   n_output_tokens: 3509
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-673db2b5cafd05346e5ea4b8__xnePgpV/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-673db2b5cafd05346e5ea4b8__xnePgpV/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-673e9bb58e7609d034b4ec54"
@@ -239,7 +239,7 @@
   n_input_tokens: 169056
   n_cache_tokens: 157184
   n_output_tokens: 5582
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-673e9bb58e7609d034b4ec54__87AURiN/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-673e9bb58e7609d034b4ec54__87AURiN/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-674d5d4980a9a6adc4f86bc6"
@@ -250,7 +250,7 @@
   n_input_tokens: 98778
   n_cache_tokens: 76544
   n_output_tokens: 9491
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-674d5d4980a9a6adc4f86bc6__FE8amHJ/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-674d5d4980a9a6adc4f86bc6__FE8amHJ/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-676df4158b07cdbcd761e9f2"
@@ -261,7 +261,7 @@
   n_input_tokens: 284214
   n_cache_tokens: 259328
   n_output_tokens: 10222
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-676df4158b07cdbcd761e9f2__6FkGWnn/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-676df4158b07cdbcd761e9f2__6FkGWnn/agent/penguin/traces"
 - source:
     - benchmark_id: "hle-diamond-reasoning-50-test"
       task_id: "CASE-HLE-67c7405475ac82e0c70a0cfe"
@@ -272,4 +272,4 @@
   n_input_tokens: 43918
   n_cache_tokens: 31488
   n_output_tokens: 1998
-  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8f586ef97c0862a20a99c8c40afaf50cd31c7235/traces/test-base-stock-2/HLE-67c7405475ac82e0c70a0cfe__cPbfxb3/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/hle-diamond-step-ace-records/tree/8016f40d1f3450d1a8c1674597f1fd0febc1b9be/traces/test-base-stock-2/HLE-67c7405475ac82e0c70a0cfe__cPbfxb3/agent/penguin/traces"
