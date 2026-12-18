@@ -6,7 +6,7 @@
 
 ```bash
 git clone https://github.com/Nhckdvrl/hle-diamond-step-ace-records records
-git -C records checkout --detach 8016f40d1f3450d1a8c1674597f1fd0febc1b9be
+git -C records checkout --detach 7326dbe592c1fc6cd4681c187d8b36f6a0148a14
 python3 records/tools/recompute_scores.py records \
   --check experiments/hle-diamond-reasoning-50
 ```
@@ -106,5 +106,5 @@ done
 ## 4. `trace_filepath` 对应的文件
 
 - `attempt-*.yaml` 里的 `trace_filepath` 指向记录仓库固定提交下的 `traces/<job>/<trial>/agent/penguin/traces/`。
-- 那里是**删去题目的副本**：凡是引用了题目原文的消息、推理和工具输出，整段换成占位符，canary 行保留。原因是 hle-diamond 要求原始轨迹不要公开。
+- 那里是**删去题目的副本**：凡是引用了题目原文的消息、推理和工具输出，整段换成占位符，canary 句子保留；本机地址替换为 `<host>`，经阅读代理抓取的网页里回显的访问者地址替换为 `<proxy-ip>`。原因是 hle-diamond 要求原始轨迹不要公开。
 - 原始轨迹的 SHA-256 在 `raw-sha256.txt`，原始文件放在私有仓库，审阅需要时可以提供。
