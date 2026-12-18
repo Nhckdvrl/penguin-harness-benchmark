@@ -6,7 +6,7 @@
 
 ```bash
 git clone https://github.com/Nhckdvrl/hle-diamond-step-ace-records records
-git -C records checkout --detach 4bdfac1fc3442d03c4a6504ce5e03a7f4133681d
+git -C records checkout --detach 8f586ef97c0862a20a99c8c40afaf50cd31c7235
 python3 records/tools/recompute_scores.py records \
   --check experiments/hle-diamond-reasoning-50
 ```
