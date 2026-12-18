@@ -1,0 +1,12 @@
+time: "2026-12-18T01:01:00Z"
+summary: "Frozen ACE playbook v33 (31 rules, frozen 2026-12-17T22:47:44Z before any Test run). Against the stock Baseline on the same 25 Test questions, 3 paired attempts: score 73.33 vs 77.33 (attempts 72.00/72.00/76.00 vs 72.00/76.00/84.00), pass@3 88.0 vs 92.0; of 75 paired cells 8 better, 11 worse, 56 equal; exact sign-flip test over the 25 questions p = 0.67. Timeouts 5 vs 2. Per attempt (mean of 3): Agent time 1.57 h vs 1.36 h, input tokens 21.23 M vs 16.31 M, output 0.38 M vs 0.31 M, USD 4.37 vs 3.39. Shell web lookups in 25 vs 19 cells; without every pair that has one: 84.44 vs 86.67 (45 pairs). Training cost: 54 solver cells USD 8.57, 26 Reflector and 25 Curator calls USD 0.78."
+summary_zh: "冻结的 ACE playbook v33（31 条规则，2026-12-17T22:47:44Z 冻结，早于任何 Test 运行）。与 stock Baseline 在同样 25 道 Test 题上成对比较 3 轮：得分 73.33 对 77.33（各轮 72.00/72.00/76.00 对 72.00/76.00/84.00），pass@3 88.0 对 92.0；75 个成对格中 8 格更好、11 格更差、56 格相同；25 题上的精确符号翻转检验 p = 0.67。超时 5 对 2。每轮平均：Agent 用时 1.57 小时对 1.36 小时，输入 token 21.23 M 对 16.31 M，输出 0.38 M 对 0.31 M，花费 4.37 美元对 3.39 美元。用 shell 联网检索的格子 25 对 19；去掉任一方检索过的成对格后为 84.44 对 86.67（剩 45 对）。训练花费：作答 54 格 8.57 美元，Reflector 26 次、Curator 25 次共 0.78 美元。"
+score_mean: 73.33
+score_std: 2.31
+pass@k: 88.0
+n_attempt: 3
+cost: 4.374584
+duration_ms: 5636224.3
+n_input_tokens: 21226155
+n_cache_tokens: 19865856
+n_output_tokens: 380629

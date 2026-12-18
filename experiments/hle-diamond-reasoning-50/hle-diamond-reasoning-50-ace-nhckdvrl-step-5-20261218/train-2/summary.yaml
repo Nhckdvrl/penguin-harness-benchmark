@@ -1,0 +1,12 @@
+time: "2026-12-18T01:17:08Z"
+summary: "Final playbook (v33, 31 rules) on the 25 Train questions after training: 17 correct, 3 timeouts. Training (25 samples, one pass): generation correct 16, post-curation observation correct 15, 7 budget-exhausted cells counted incorrect; stock Baseline on Train 21 correct, 1 timeout."
+summary_zh: "训练后的最终 playbook（v33，31 条规则）在 25 道 Train 题上答对 17 道，3 道超时。训练（25 个样本，一遍）：作答答对 16 个，观察答对 15 个，7 格预算用尽记为答错；stock Baseline 在 Train 上答对 21 道，1 道超时。"
+score_mean: 68.0
+score_std: null
+pass@k: 68.0
+n_attempt: 1
+cost: 4.094261
+duration_ms: 5253868.0
+n_input_tokens: 18465661
+n_cache_tokens: 16991488
+n_output_tokens: 341088
